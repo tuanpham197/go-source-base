@@ -1,0 +1,45 @@
+# Development Dockerfile with Air hot reload
+FROM golang:1.25-alpine
+
+# Install necessary packages for development
+RUN apk add --no-cache \
+    git \
+    ca-certificates \
+    tzdata \
+    && rm -rf /var/cache/apk/*
+
+# Set working directory
+WORKDIR /app
+
+# Install Air for hot reload and sqlc
+RUN go install github.com/air-verse/air@latest && \
+    go install github.com/sqlc-dev/sqlc/cmd/sqlc@latest
+
+# Copy go mod files first for better caching
+COPY go.mod go.sum ./
+
+# Download dependencies
+RUN go mod download
+
+# Copy source code
+COPY . .
+
+# Run go mod tidy to ensure dependencies are up to date
+RUN go mod tidy
+
+# Create non-root user
+RUN adduser -D -g '' appuser && \
+    chown -R appuser:appuser /app && \
+    chown -R appuser:appuser /go
+
+# Create tmp directory with proper permissions
+RUN mkdir -p /app/tmp && chmod -R 777 /app/tmp
+
+# Switch to non-root user
+USER appuser
+
+# Expose port
+EXPOSE 8080
+
+# Run with Air for development
+CMD ["air", "-c", ".air.toml"]

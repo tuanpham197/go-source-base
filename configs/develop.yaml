@@ -1,0 +1,23 @@
+server:
+  port: 8001
+mysql:
+  host: 127.0.0.1
+  port: 3306
+  username: root
+  password: 123456
+  dbname: db_blog
+  maxIdleConns: 10
+  maxOpenConns: 100
+  connectMaxLifeTime: 3600
+logger:
+  log_level: debug
+  file_name: "./storages/logs/dev.xxx.log"
+  max_size: 500
+  max_backups: 3
+  max_age: 28
+  compress: true
+redis:
+  host: 127.0.0.1
+  port: 6379
+  password:
+  database: 0

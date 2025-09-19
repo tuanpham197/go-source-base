@@ -1,0 +1,892 @@
+{"level":"INFO","time":"2024-08-25T22:04:22.589+0700","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-08-25T23:04:43.223+0700","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-08-25T23:36:31.881+0700","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-08-25T23:36:31.925+0700","caller":"initialize/mysql.go:32","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-08-25T23:37:52.877+0700","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-08-25T23:37:52.891+0700","caller":"initialize/mysql.go:32","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-08-25T23:38:57.168+0700","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-08-25T23:38:57.181+0700","caller":"initialize/mysql.go:32","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-09-14T15:27:06.439+0700","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"ERROR","time":"2024-09-14T15:27:06.440+0700","caller":"initialize/mysql.go:16","msg":"Init mysql error","error":"dial tcp 127.0.0.1:3306: connect: connection refused","stacktrace":"z-erp-internal-be/internal/initialize.checkErrorPanic\n\t/Users/macbook/tuan/blog_api/internal/initialize/mysql.go:16\nz-erp-internal-be/internal/initialize.InitMySql\n\t/Users/macbook/tuan/blog_api/internal/initialize/mysql.go:30\nz-erp-internal-be/internal/initialize.Run\n\t/Users/macbook/tuan/blog_api/internal/initialize/run.go:17\nmain.main\n\t/Users/macbook/tuan/blog_api/cmd/server/main.go:8\nruntime.main\n\t/opt/homebrew/Cellar/go/1.21.4/libexec/src/runtime/proc.go:267"}
+{"level":"INFO","time":"2024-09-14T15:27:33.697+0700","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-09-14T15:27:33.719+0700","caller":"initialize/mysql.go:32","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-09-14T15:31:54.923+0700","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-09-14T15:31:54.937+0700","caller":"initialize/mysql.go:32","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-09-14T15:31:55.046+0700","caller":"initialize/redis.go:50","msg":"Value example redis: ","score":"100"}
+{"level":"INFO","time":"2024-09-29T13:55:04.421+0700","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"ERROR","time":"2024-09-29T13:55:04.422+0700","caller":"initialize/mysql.go:16","msg":"Init mysql error","error":"dial tcp 127.0.0.1:3306: connect: connection refused","stacktrace":"z-erp-internal-be/internal/initialize.checkErrorPanic\n\t/Users/macbook/tuan/blog_api/internal/initialize/mysql.go:16\nz-erp-internal-be/internal/initialize.InitMySql\n\t/Users/macbook/tuan/blog_api/internal/initialize/mysql.go:30\nz-erp-internal-be/internal/initialize.Run\n\t/Users/macbook/tuan/blog_api/internal/initialize/run.go:17\nmain.main\n\t/Users/macbook/tuan/blog_api/cmd/server/main.go:8\nruntime.main\n\t/opt/homebrew/opt/go/libexec/src/runtime/proc.go:267"}
+{"level":"INFO","time":"2024-09-29T13:57:11.447+0700","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-09-29T13:57:11.492+0700","caller":"initialize/mysql.go:32","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-09-29T13:57:11.617+0700","caller":"initialize/redis.go:50","msg":"Value example redis: ","score":"100"}
+{"level":"INFO","time":"2024-09-29T13:58:14.675+0700","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-09-29T13:58:14.692+0700","caller":"initialize/mysql.go:32","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-09-29T13:58:14.794+0700","caller":"initialize/redis.go:50","msg":"Value example redis: ","score":"100"}
+{"level":"INFO","time":"2024-09-29T14:01:13.968+0700","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-09-29T14:01:14.060+0700","caller":"initialize/mysql.go:32","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-09-29T14:01:14.199+0700","caller":"initialize/redis.go:50","msg":"Value example redis: ","score":"100"}
+{"level":"INFO","time":"2024-09-29T14:04:13.401+0700","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-09-29T14:04:13.455+0700","caller":"initialize/mysql.go:32","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-09-29T14:04:13.542+0700","caller":"initialize/redis.go:50","msg":"Value example redis: ","score":"100"}
+{"level":"INFO","time":"2024-09-29T14:04:55.289+0700","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-09-29T14:04:55.311+0700","caller":"initialize/mysql.go:32","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-09-29T14:04:55.419+0700","caller":"initialize/redis.go:50","msg":"Value example redis: ","score":"100"}
+{"level":"INFO","time":"2024-09-29T14:05:45.616+0700","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-09-29T14:05:45.632+0700","caller":"initialize/mysql.go:32","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-09-29T14:05:45.735+0700","caller":"initialize/redis.go:50","msg":"Value example redis: ","score":"100"}
+{"level":"INFO","time":"2024-09-29T14:06:17.232+0700","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-09-29T14:06:17.255+0700","caller":"initialize/mysql.go:32","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-09-29T14:06:17.376+0700","caller":"initialize/redis.go:50","msg":"Value example redis: ","score":"100"}
+{"level":"INFO","time":"2024-09-29T14:06:53.143+0700","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-09-29T14:06:53.156+0700","caller":"initialize/mysql.go:32","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-09-29T14:06:53.271+0700","caller":"initialize/redis.go:50","msg":"Value example redis: ","score":"100"}
+{"level":"INFO","time":"2024-09-29T14:08:12.683+0700","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-09-29T14:08:12.713+0700","caller":"initialize/mysql.go:32","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-09-29T14:08:12.819+0700","caller":"initialize/redis.go:50","msg":"Value example redis: ","score":"100"}
+{"level":"INFO","time":"2024-09-29T14:15:31.313+0700","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-09-29T14:15:31.350+0700","caller":"initialize/mysql.go:32","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-09-29T14:15:31.460+0700","caller":"initialize/redis.go:50","msg":"Value example redis: ","score":"100"}
+{"level":"INFO","time":"2024-09-29T16:03:19.681+0700","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-09-29T16:03:19.749+0700","caller":"initialize/mysql.go:32","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-09-29T16:03:19.909+0700","caller":"initialize/redis.go:50","msg":"Value example redis: ","score":"100"}
+{"level":"INFO","time":"2024-09-29T16:28:56.843+0700","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-09-29T16:28:56.873+0700","caller":"initialize/mysql.go:33","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-09-29T16:28:57.002+0700","caller":"initialize/redis.go:50","msg":"Value example redis: ","score":"100"}
+{"level":"INFO","time":"2024-09-29T16:29:39.044+0700","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-09-29T16:29:39.076+0700","caller":"initialize/mysql.go:33","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-09-29T16:29:39.189+0700","caller":"initialize/redis.go:50","msg":"Value example redis: ","score":"100"}
+{"level":"INFO","time":"2024-09-29T16:30:40.873+0700","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-09-29T16:30:40.895+0700","caller":"initialize/mysql.go:33","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-09-29T16:31:03.283+0700","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-09-29T16:31:03.301+0700","caller":"initialize/mysql.go:33","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-09-29T16:31:03.563+0700","caller":"initialize/redis.go:50","msg":"Value example redis: ","score":"100"}
+{"level":"INFO","time":"2024-12-20T08:43:35.233+0700","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"ERROR","time":"2024-12-20T08:43:35.287+0700","caller":"initialize/mysql.go:15","msg":"Init mysql error","error":"dial tcp: lookup mysql_container: no such host","stacktrace":"z-erp-internal-be/internal/initialize.checkErrorPanic\n\t/Users/macbook/tuan/blog_api/internal/initialize/mysql.go:15\nz-erp-internal-be/internal/initialize.InitMySql\n\t/Users/macbook/tuan/blog_api/internal/initialize/mysql.go:29\nz-erp-internal-be/internal/initialize.Run\n\t/Users/macbook/tuan/blog_api/internal/initialize/run.go:17\nmain.main\n\t/Users/macbook/tuan/blog_api/cmd/server/main.go:8\nruntime.main\n\t/opt/homebrew/Cellar/go/1.23.2/libexec/src/runtime/proc.go:272"}
+{"level":"INFO","time":"2024-12-20T08:45:02.810+0700","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"ERROR","time":"2024-12-20T08:45:02.873+0700","caller":"initialize/mysql.go:15","msg":"Init mysql error","error":"dial tcp: lookup mysql: no such host","stacktrace":"z-erp-internal-be/internal/initialize.checkErrorPanic\n\t/Users/macbook/tuan/blog_api/internal/initialize/mysql.go:15\nz-erp-internal-be/internal/initialize.InitMySql\n\t/Users/macbook/tuan/blog_api/internal/initialize/mysql.go:29\nz-erp-internal-be/internal/initialize.Run\n\t/Users/macbook/tuan/blog_api/internal/initialize/run.go:17\nmain.main\n\t/Users/macbook/tuan/blog_api/cmd/server/main.go:8\nruntime.main\n\t/opt/homebrew/Cellar/go/1.23.2/libexec/src/runtime/proc.go:272"}
+{"level":"INFO","time":"2024-12-20T01:53:02.380Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-20T01:53:02.691Z","caller":"initialize/mysql.go:31","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-20T01:58:23.027Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"ERROR","time":"2024-12-20T01:58:23.033Z","caller":"initialize/mysql.go:15","msg":"Init mysql error","error":"dial tcp 172.21.0.2:3306: connect: connection refused","stacktrace":"z-erp-internal-be/internal/initialize.checkErrorPanic\n\t/app/internal/initialize/mysql.go:15\nz-erp-internal-be/internal/initialize.InitMySql\n\t/app/internal/initialize/mysql.go:29\nz-erp-internal-be/internal/initialize.Run\n\t/app/internal/initialize/run.go:17\nmain.main\n\t/app/cmd/server/main.go:8\nruntime.main\n\t/usr/local/go/src/runtime/proc.go:267"}
+{"level":"INFO","time":"2024-12-20T01:59:44.992Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"ERROR","time":"2024-12-20T01:59:45.006Z","caller":"initialize/mysql.go:15","msg":"Init mysql error","error":"dial tcp 172.21.0.2:3306: connect: connection refused","stacktrace":"z-erp-internal-be/internal/initialize.checkErrorPanic\n\t/app/internal/initialize/mysql.go:15\nz-erp-internal-be/internal/initialize.InitMySql\n\t/app/internal/initialize/mysql.go:29\nz-erp-internal-be/internal/initialize.Run\n\t/app/internal/initialize/run.go:17\nmain.main\n\t/app/cmd/server/main.go:8\nruntime.main\n\t/usr/local/go/src/runtime/proc.go:267"}
+{"level":"INFO","time":"2024-12-20T06:42:43.999Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-20T06:42:44.149Z","caller":"initialize/mysql.go:31","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-20T06:42:59.574Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-20T06:42:59.579Z","caller":"initialize/mysql.go:31","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-20T06:43:23.687Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-20T06:43:23.701Z","caller":"initialize/mysql.go:31","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-21T08:21:20.178Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"ERROR","time":"2024-12-21T08:21:20.184Z","caller":"initialize/mysql.go:15","msg":"Init mysql error","error":"dial tcp 172.21.0.2:3306: connect: connection refused","stacktrace":"z-erp-internal-be/internal/initialize.checkErrorPanic\n\t/app/internal/initialize/mysql.go:15\nz-erp-internal-be/internal/initialize.InitMySql\n\t/app/internal/initialize/mysql.go:29\nz-erp-internal-be/internal/initialize.Run\n\t/app/internal/initialize/run.go:17\nmain.main\n\t/app/cmd/server/main.go:8\nruntime.main\n\t/usr/local/go/src/runtime/proc.go:267"}
+{"level":"INFO","time":"2024-12-21T15:39:37.129Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-21T15:39:37.149Z","caller":"initialize/mysql.go:31","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-22T08:21:12.126Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-22T08:21:12.164Z","caller":"initialize/mysql.go:31","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-22T08:21:12.177Z","caller":"initialize/redis.go:50","msg":"Value example redis: ","score":"100"}
+{"level":"INFO","time":"2024-12-22T08:22:03.721Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-22T08:22:03.735Z","caller":"initialize/mysql.go:31","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-22T08:22:03.741Z","caller":"initialize/redis.go:50","msg":"Value example redis: ","score":"100"}
+{"level":"INFO","time":"2024-12-22T08:28:09.019Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-22T08:28:09.027Z","caller":"initialize/mysql.go:31","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-22T08:28:09.031Z","caller":"initialize/redis.go:49","msg":"Value example redis: ","score":"100"}
+{"level":"INFO","time":"2024-12-22T08:35:47.698Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-22T08:35:47.752Z","caller":"initialize/mysql.go:31","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-22T08:35:47.756Z","caller":"initialize/redis.go:49","msg":"Value example redis: ","score":"100"}
+{"level":"INFO","time":"2024-12-23T13:52:55.959Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-23T13:52:56.033Z","caller":"initialize/mysql.go:31","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-23T13:52:56.051Z","caller":"initialize/redis.go:49","msg":"Value example redis: ","score":"100"}
+{"level":"INFO","time":"2024-12-23T13:57:27.881Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-23T13:57:27.891Z","caller":"initialize/mysql.go:31","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-23T13:57:27.893Z","caller":"initialize/redis.go:49","msg":"Value example redis: ","score":"100"}
+{"level":"INFO","time":"2024-12-23T13:58:33.944Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-23T13:58:33.948Z","caller":"initialize/mysql.go:31","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-23T13:58:33.949Z","caller":"initialize/redis.go:49","msg":"Value example redis: ","score":"100"}
+{"level":"INFO","time":"2024-12-23T14:00:03.073Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-23T14:00:03.079Z","caller":"initialize/mysql.go:31","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-23T14:00:03.081Z","caller":"initialize/redis.go:49","msg":"Value example redis: ","score":"100"}
+{"level":"INFO","time":"2024-12-23T14:00:34.055Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-23T14:00:34.064Z","caller":"initialize/mysql.go:31","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-23T14:00:34.066Z","caller":"initialize/redis.go:49","msg":"Value example redis: ","score":"100"}
+{"level":"INFO","time":"2024-12-23T14:00:47.757Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-23T14:00:47.770Z","caller":"initialize/mysql.go:31","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-23T14:00:47.772Z","caller":"initialize/redis.go:49","msg":"Value example redis: ","score":"100"}
+{"level":"INFO","time":"2024-12-23T14:01:41.048Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-23T14:01:41.089Z","caller":"initialize/mysql.go:31","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-23T14:01:41.093Z","caller":"initialize/redis.go:49","msg":"Value example redis: ","score":"100"}
+{"level":"INFO","time":"2024-12-23T14:03:10.241Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-23T14:03:10.249Z","caller":"initialize/mysql.go:31","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-23T14:03:10.252Z","caller":"initialize/redis.go:49","msg":"Value example redis: ","score":"100"}
+{"level":"INFO","time":"2024-12-23T14:03:17.779Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-23T14:03:17.831Z","caller":"initialize/mysql.go:31","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-23T14:03:17.834Z","caller":"initialize/redis.go:49","msg":"Value example redis: ","score":"100"}
+{"level":"INFO","time":"2024-12-23T14:05:13.532Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-23T14:05:13.542Z","caller":"initialize/mysql.go:31","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-23T14:05:13.545Z","caller":"initialize/redis.go:49","msg":"Value example redis: ","score":"100"}
+{"level":"INFO","time":"2024-12-23T14:06:01.933Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-23T14:06:01.942Z","caller":"initialize/mysql.go:31","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-23T14:06:01.947Z","caller":"initialize/redis.go:49","msg":"Value example redis: ","score":"100"}
+{"level":"INFO","time":"2024-12-23T14:06:31.833Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-23T14:06:31.863Z","caller":"initialize/mysql.go:31","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-23T14:06:31.866Z","caller":"initialize/redis.go:49","msg":"Value example redis: ","score":"100"}
+{"level":"INFO","time":"2024-12-23T14:06:57.839Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-23T14:06:57.859Z","caller":"initialize/mysql.go:31","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-23T14:06:57.862Z","caller":"initialize/redis.go:49","msg":"Value example redis: ","score":"100"}
+{"level":"INFO","time":"2024-12-23T14:08:27.924Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-23T14:08:27.953Z","caller":"initialize/mysql.go:31","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-23T14:08:27.960Z","caller":"initialize/redis.go:49","msg":"Value example redis: ","score":"100"}
+{"level":"INFO","time":"2024-12-23T14:09:20.112Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-23T14:09:20.144Z","caller":"initialize/mysql.go:31","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-23T14:09:20.210Z","caller":"initialize/redis.go:49","msg":"Value example redis: ","score":"100"}
+{"level":"INFO","time":"2024-12-23T14:09:22.525Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-23T14:09:22.528Z","caller":"initialize/mysql.go:31","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-23T14:09:22.530Z","caller":"initialize/redis.go:49","msg":"Value example redis: ","score":"100"}
+{"level":"INFO","time":"2024-12-23T14:09:53.542Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-23T14:09:53.546Z","caller":"initialize/mysql.go:31","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-23T14:09:53.548Z","caller":"initialize/redis.go:49","msg":"Value example redis: ","score":"100"}
+{"level":"INFO","time":"2024-12-23T14:10:04.050Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-23T14:10:04.111Z","caller":"initialize/mysql.go:31","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-23T14:10:04.113Z","caller":"initialize/redis.go:49","msg":"Value example redis: ","score":"100"}
+{"level":"INFO","time":"2024-12-23T14:10:16.131Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-23T14:10:16.139Z","caller":"initialize/mysql.go:31","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-23T14:10:16.141Z","caller":"initialize/redis.go:49","msg":"Value example redis: ","score":"100"}
+{"level":"INFO","time":"2024-12-23T14:11:56.245Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-23T14:11:56.252Z","caller":"initialize/mysql.go:31","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-23T14:11:56.254Z","caller":"initialize/redis.go:49","msg":"Value example redis: ","score":"100"}
+{"level":"INFO","time":"2024-12-23T14:15:24.814Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-23T14:15:24.949Z","caller":"initialize/mysql.go:31","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-23T14:15:24.998Z","caller":"initialize/redis.go:49","msg":"Value example redis: ","score":"100"}
+{"level":"INFO","time":"2024-12-23T14:15:55.403Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-23T14:15:55.412Z","caller":"initialize/mysql.go:31","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-23T14:15:55.415Z","caller":"initialize/redis.go:49","msg":"Value example redis: ","score":"100"}
+{"level":"INFO","time":"2024-12-23T14:16:53.520Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-23T14:16:53.541Z","caller":"initialize/mysql.go:31","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-23T14:16:53.544Z","caller":"initialize/redis.go:49","msg":"Value example redis: ","score":"100"}
+{"level":"INFO","time":"2024-12-23T14:19:45.278Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-23T14:19:45.282Z","caller":"initialize/mysql.go:32","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-23T14:19:45.328Z","caller":"initialize/redis.go:49","msg":"Value example redis: ","score":"100"}
+{"level":"INFO","time":"2024-12-23T14:19:50.747Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-23T14:19:50.755Z","caller":"initialize/mysql.go:32","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-23T14:19:50.757Z","caller":"initialize/redis.go:49","msg":"Value example redis: ","score":"100"}
+{"level":"INFO","time":"2024-12-23T14:20:25.528Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-23T14:20:25.547Z","caller":"initialize/mysql.go:32","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-23T14:20:25.927Z","caller":"initialize/redis.go:49","msg":"Value example redis: ","score":"100"}
+{"level":"INFO","time":"2024-12-23T14:21:09.239Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-23T14:21:09.249Z","caller":"initialize/mysql.go:32","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-23T14:21:09.434Z","caller":"initialize/redis.go:49","msg":"Value example redis: ","score":"100"}
+{"level":"INFO","time":"2024-12-23T14:21:12.328Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-23T14:21:12.331Z","caller":"initialize/mysql.go:32","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-23T14:21:12.340Z","caller":"initialize/redis.go:49","msg":"Value example redis: ","score":"100"}
+{"level":"INFO","time":"2024-12-23T14:27:26.543Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-23T14:27:26.549Z","caller":"initialize/mysql.go:32","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-23T14:27:26.558Z","caller":"initialize/redis.go:49","msg":"Value example redis: ","score":"100"}
+{"level":"INFO","time":"2024-12-23T14:27:34.322Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-23T14:27:34.330Z","caller":"initialize/mysql.go:32","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-23T14:27:34.342Z","caller":"initialize/redis.go:49","msg":"Value example redis: ","score":"100"}
+{"level":"INFO","time":"2024-12-23T14:27:42.651Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-23T14:27:42.666Z","caller":"initialize/mysql.go:32","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-23T14:27:42.677Z","caller":"initialize/redis.go:49","msg":"Value example redis: ","score":"100"}
+{"level":"INFO","time":"2024-12-23T14:28:31.057Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-23T14:28:31.063Z","caller":"initialize/mysql.go:32","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-23T14:28:31.074Z","caller":"initialize/redis.go:49","msg":"Value example redis: ","score":"100"}
+{"level":"INFO","time":"2024-12-23T14:30:23.845Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-23T14:30:23.855Z","caller":"initialize/mysql.go:32","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-23T14:30:23.919Z","caller":"initialize/redis.go:49","msg":"Value example redis: ","score":"100"}
+{"level":"INFO","time":"2024-12-23T14:31:33.438Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-23T14:31:33.443Z","caller":"initialize/mysql.go:32","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-23T14:31:33.457Z","caller":"initialize/redis.go:49","msg":"Value example redis: ","score":"100"}
+{"level":"ERROR","time":"2024-12-23T14:31:36.692Z","caller":"service/user.service.go:62","msg":"Error redis","stacktrace":"z-erp-internal-be/internal/service.userService.Register\n\t/app/internal/service/user.service.go:62\nz-erp-internal-be/internal/controller.(*UserController).Register\n\t/app/internal/controller/user.controller.go:31\ngithub.com/gin-gonic/gin.(*Context).Next\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/context.go:185\ngithub.com/gin-gonic/gin.CustomRecoveryWithWriter.func1\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/recovery.go:102\ngithub.com/gin-gonic/gin.(*Context).Next\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/context.go:185\ngithub.com/gin-gonic/gin.LoggerWithConfig.func1\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/logger.go:249\ngithub.com/gin-gonic/gin.(*Context).Next\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/context.go:185\ngithub.com/gin-gonic/gin.(*Engine).handleHTTPRequest\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/gin.go:633\ngithub.com/gin-gonic/gin.(*Engine).ServeHTTP\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/gin.go:589\nnet/http.serverHandler.ServeHTTP\n\t/usr/local/go/src/net/http/server.go:2943\nnet/http.(*conn).serve\n\t/usr/local/go/src/net/http/server.go:2014"}
+{"level":"INFO","time":"2024-12-23T14:33:59.987Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-23T14:33:59.994Z","caller":"initialize/mysql.go:32","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-23T14:34:00.003Z","caller":"initialize/redis.go:49","msg":"Value example redis: ","score":"100"}
+{"level":"INFO","time":"2024-12-23T14:34:27.942Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-23T14:34:27.953Z","caller":"initialize/mysql.go:32","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-23T14:34:27.972Z","caller":"initialize/redis.go:49","msg":"Value example redis: ","score":"100"}
+{"level":"INFO","time":"2024-12-23T14:35:03.864Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-23T14:35:03.887Z","caller":"initialize/mysql.go:32","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-23T14:35:03.896Z","caller":"initialize/redis.go:49","msg":"Value example redis: ","score":"100"}
+{"level":"INFO","time":"2024-12-23T14:37:21.565Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-23T14:37:21.575Z","caller":"initialize/mysql.go:32","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-23T14:37:21.587Z","caller":"initialize/redis.go:49","msg":"Value example redis: ","score":"100"}
+{"level":"INFO","time":"2024-12-23T14:38:10.781Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-23T14:38:10.790Z","caller":"initialize/mysql.go:32","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-23T14:38:10.800Z","caller":"initialize/redis.go:49","msg":"Value example redis: ","score":"100"}
+{"level":"INFO","time":"2024-12-23T14:42:34.677Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-23T14:42:34.684Z","caller":"initialize/mysql.go:32","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-23T14:42:34.703Z","caller":"initialize/redis.go:49","msg":"Value example redis: ","score":"100"}
+{"level":"INFO","time":"2024-12-23T14:43:16.754Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-23T14:43:16.758Z","caller":"initialize/mysql.go:32","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-23T14:43:16.792Z","caller":"initialize/redis.go:49","msg":"Value example redis: ","score":"100"}
+{"level":"INFO","time":"2024-12-23T14:44:47.949Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-23T14:44:47.966Z","caller":"initialize/mysql.go:32","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-23T14:44:47.976Z","caller":"initialize/redis.go:49","msg":"Value example redis: ","score":"100"}
+{"level":"INFO","time":"2024-12-23T14:45:49.365Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-23T14:45:49.375Z","caller":"initialize/mysql.go:32","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-23T14:45:49.385Z","caller":"initialize/redis.go:49","msg":"Value example redis: ","score":"100"}
+{"level":"INFO","time":"2024-12-23T14:47:14.540Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-23T14:47:14.549Z","caller":"initialize/mysql.go:32","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-23T14:47:14.557Z","caller":"initialize/redis.go:49","msg":"Value example redis: ","score":"100"}
+{"level":"INFO","time":"2024-12-23T14:47:48.573Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-23T14:47:48.582Z","caller":"initialize/mysql.go:32","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-23T14:47:48.600Z","caller":"initialize/redis.go:49","msg":"Value example redis: ","score":"100"}
+{"level":"INFO","time":"2024-12-23T14:49:25.726Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-23T14:49:25.758Z","caller":"initialize/mysql.go:32","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-23T14:49:25.775Z","caller":"initialize/redis.go:49","msg":"Value example redis: ","score":"100"}
+{"level":"INFO","time":"2024-12-23T15:19:41.580Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-23T15:19:41.604Z","caller":"initialize/mysql.go:32","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-23T15:19:41.719Z","caller":"initialize/redis.go:49","msg":"Value example redis: ","score":"100"}
+{"level":"INFO","time":"2024-12-23T15:21:26.862Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-23T15:21:26.885Z","caller":"initialize/mysql.go:32","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-23T15:21:26.909Z","caller":"initialize/redis.go:49","msg":"Value example redis: ","score":"100"}
+{"level":"INFO","time":"2024-12-23T15:21:30.599Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-23T15:21:30.602Z","caller":"initialize/mysql.go:32","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-23T15:21:30.658Z","caller":"initialize/redis.go:49","msg":"Value example redis: ","score":"100"}
+{"level":"INFO","time":"2024-12-23T15:22:33.464Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-23T15:22:33.499Z","caller":"initialize/mysql.go:32","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-23T15:22:33.512Z","caller":"initialize/redis.go:49","msg":"Value example redis: ","score":"100"}
+{"level":"INFO","time":"2024-12-23T15:24:24.169Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-23T15:24:24.177Z","caller":"initialize/mysql.go:32","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-23T15:24:24.190Z","caller":"initialize/redis.go:49","msg":"Value example redis: ","score":"100"}
+{"level":"INFO","time":"2024-12-23T15:24:55.956Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-23T15:24:55.968Z","caller":"initialize/mysql.go:32","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-23T15:24:55.978Z","caller":"initialize/redis.go:49","msg":"Value example redis: ","score":"100"}
+{"level":"INFO","time":"2024-12-23T15:25:55.063Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-23T15:25:55.071Z","caller":"initialize/mysql.go:32","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-23T15:25:55.081Z","caller":"initialize/redis.go:49","msg":"Value example redis: ","score":"100"}
+{"level":"INFO","time":"2024-12-23T15:26:30.377Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-23T15:26:30.384Z","caller":"initialize/mysql.go:32","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-23T15:26:30.394Z","caller":"initialize/redis.go:49","msg":"Value example redis: ","score":"200"}
+{"level":"INFO","time":"2024-12-23T15:27:56.762Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-23T15:27:56.767Z","caller":"initialize/mysql.go:32","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-23T15:27:56.778Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-23T15:29:29.774Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-23T15:29:29.778Z","caller":"initialize/mysql.go:32","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-23T15:29:29.786Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-23T15:29:59.193Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-23T15:29:59.201Z","caller":"initialize/mysql.go:32","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-23T15:29:59.211Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-23T15:30:44.068Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-23T15:30:44.077Z","caller":"initialize/mysql.go:32","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-23T15:30:44.085Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-23T15:31:14.074Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-23T15:31:14.079Z","caller":"initialize/mysql.go:32","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-23T15:31:14.087Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-23T15:32:01.883Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-23T15:32:01.891Z","caller":"initialize/mysql.go:32","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-23T15:32:01.905Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-23T15:32:20.476Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-23T15:32:20.484Z","caller":"initialize/mysql.go:32","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-23T15:32:20.504Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-23T15:32:41.099Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-23T15:32:41.107Z","caller":"initialize/mysql.go:32","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-23T15:32:41.117Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-23T15:33:21.674Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-23T15:33:21.680Z","caller":"initialize/mysql.go:32","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-23T15:33:21.688Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-23T15:33:26.163Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-23T15:33:26.166Z","caller":"initialize/mysql.go:32","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-23T15:33:26.172Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"ERROR","time":"2024-12-23T15:33:30.396Z","caller":"service/user.service.go:59","msg":"Error redis","stacktrace":"z-erp-internal-be/internal/service.userService.Register\n\t/app/internal/service/user.service.go:59\nz-erp-internal-be/internal/controller.(*UserController).Register\n\t/app/internal/controller/user.controller.go:29\ngithub.com/gin-gonic/gin.(*Context).Next\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/context.go:185\ngithub.com/gin-gonic/gin.CustomRecoveryWithWriter.func1\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/recovery.go:102\ngithub.com/gin-gonic/gin.(*Context).Next\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/context.go:185\ngithub.com/gin-gonic/gin.LoggerWithConfig.func1\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/logger.go:249\ngithub.com/gin-gonic/gin.(*Context).Next\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/context.go:185\ngithub.com/gin-gonic/gin.(*Engine).handleHTTPRequest\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/gin.go:633\ngithub.com/gin-gonic/gin.(*Engine).ServeHTTP\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/gin.go:589\nnet/http.serverHandler.ServeHTTP\n\t/usr/local/go/src/net/http/server.go:2943\nnet/http.(*conn).serve\n\t/usr/local/go/src/net/http/server.go:2014"}
+{"level":"INFO","time":"2024-12-23T15:34:32.868Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-23T15:34:32.877Z","caller":"initialize/mysql.go:32","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-23T15:34:32.887Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"ERROR","time":"2024-12-23T15:34:36.289Z","caller":"service/user.service.go:59","msg":"Error redis","stacktrace":"z-erp-internal-be/internal/service.userService.Register\n\t/app/internal/service/user.service.go:59\nz-erp-internal-be/internal/controller.(*UserController).Register\n\t/app/internal/controller/user.controller.go:29\ngithub.com/gin-gonic/gin.(*Context).Next\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/context.go:185\ngithub.com/gin-gonic/gin.CustomRecoveryWithWriter.func1\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/recovery.go:102\ngithub.com/gin-gonic/gin.(*Context).Next\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/context.go:185\ngithub.com/gin-gonic/gin.LoggerWithConfig.func1\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/logger.go:249\ngithub.com/gin-gonic/gin.(*Context).Next\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/context.go:185\ngithub.com/gin-gonic/gin.(*Engine).handleHTTPRequest\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/gin.go:633\ngithub.com/gin-gonic/gin.(*Engine).ServeHTTP\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/gin.go:589\nnet/http.serverHandler.ServeHTTP\n\t/usr/local/go/src/net/http/server.go:2943\nnet/http.(*conn).serve\n\t/usr/local/go/src/net/http/server.go:2014"}
+{"level":"ERROR","time":"2024-12-23T15:34:38.354Z","caller":"service/user.service.go:59","msg":"Error redis","stacktrace":"z-erp-internal-be/internal/service.userService.Register\n\t/app/internal/service/user.service.go:59\nz-erp-internal-be/internal/controller.(*UserController).Register\n\t/app/internal/controller/user.controller.go:29\ngithub.com/gin-gonic/gin.(*Context).Next\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/context.go:185\ngithub.com/gin-gonic/gin.CustomRecoveryWithWriter.func1\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/recovery.go:102\ngithub.com/gin-gonic/gin.(*Context).Next\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/context.go:185\ngithub.com/gin-gonic/gin.LoggerWithConfig.func1\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/logger.go:249\ngithub.com/gin-gonic/gin.(*Context).Next\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/context.go:185\ngithub.com/gin-gonic/gin.(*Engine).handleHTTPRequest\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/gin.go:633\ngithub.com/gin-gonic/gin.(*Engine).ServeHTTP\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/gin.go:589\nnet/http.serverHandler.ServeHTTP\n\t/usr/local/go/src/net/http/server.go:2943\nnet/http.(*conn).serve\n\t/usr/local/go/src/net/http/server.go:2014"}
+{"level":"ERROR","time":"2024-12-23T15:34:39.047Z","caller":"service/user.service.go:59","msg":"Error redis","stacktrace":"z-erp-internal-be/internal/service.userService.Register\n\t/app/internal/service/user.service.go:59\nz-erp-internal-be/internal/controller.(*UserController).Register\n\t/app/internal/controller/user.controller.go:29\ngithub.com/gin-gonic/gin.(*Context).Next\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/context.go:185\ngithub.com/gin-gonic/gin.CustomRecoveryWithWriter.func1\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/recovery.go:102\ngithub.com/gin-gonic/gin.(*Context).Next\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/context.go:185\ngithub.com/gin-gonic/gin.LoggerWithConfig.func1\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/logger.go:249\ngithub.com/gin-gonic/gin.(*Context).Next\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/context.go:185\ngithub.com/gin-gonic/gin.(*Engine).handleHTTPRequest\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/gin.go:633\ngithub.com/gin-gonic/gin.(*Engine).ServeHTTP\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/gin.go:589\nnet/http.serverHandler.ServeHTTP\n\t/usr/local/go/src/net/http/server.go:2943\nnet/http.(*conn).serve\n\t/usr/local/go/src/net/http/server.go:2014"}
+{"level":"ERROR","time":"2024-12-23T15:34:41.876Z","caller":"service/user.service.go:59","msg":"Error redis","stacktrace":"z-erp-internal-be/internal/service.userService.Register\n\t/app/internal/service/user.service.go:59\nz-erp-internal-be/internal/controller.(*UserController).Register\n\t/app/internal/controller/user.controller.go:29\ngithub.com/gin-gonic/gin.(*Context).Next\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/context.go:185\ngithub.com/gin-gonic/gin.CustomRecoveryWithWriter.func1\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/recovery.go:102\ngithub.com/gin-gonic/gin.(*Context).Next\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/context.go:185\ngithub.com/gin-gonic/gin.LoggerWithConfig.func1\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/logger.go:249\ngithub.com/gin-gonic/gin.(*Context).Next\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/context.go:185\ngithub.com/gin-gonic/gin.(*Engine).handleHTTPRequest\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/gin.go:633\ngithub.com/gin-gonic/gin.(*Engine).ServeHTTP\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/gin.go:589\nnet/http.serverHandler.ServeHTTP\n\t/usr/local/go/src/net/http/server.go:2943\nnet/http.(*conn).serve\n\t/usr/local/go/src/net/http/server.go:2014"}
+{"level":"ERROR","time":"2024-12-23T15:34:43.524Z","caller":"service/user.service.go:59","msg":"Error redis","stacktrace":"z-erp-internal-be/internal/service.userService.Register\n\t/app/internal/service/user.service.go:59\nz-erp-internal-be/internal/controller.(*UserController).Register\n\t/app/internal/controller/user.controller.go:29\ngithub.com/gin-gonic/gin.(*Context).Next\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/context.go:185\ngithub.com/gin-gonic/gin.CustomRecoveryWithWriter.func1\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/recovery.go:102\ngithub.com/gin-gonic/gin.(*Context).Next\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/context.go:185\ngithub.com/gin-gonic/gin.LoggerWithConfig.func1\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/logger.go:249\ngithub.com/gin-gonic/gin.(*Context).Next\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/context.go:185\ngithub.com/gin-gonic/gin.(*Engine).handleHTTPRequest\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/gin.go:633\ngithub.com/gin-gonic/gin.(*Engine).ServeHTTP\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/gin.go:589\nnet/http.serverHandler.ServeHTTP\n\t/usr/local/go/src/net/http/server.go:2943\nnet/http.(*conn).serve\n\t/usr/local/go/src/net/http/server.go:2014"}
+{"level":"ERROR","time":"2024-12-23T15:34:50.887Z","caller":"service/user.service.go:59","msg":"Error redis","stacktrace":"z-erp-internal-be/internal/service.userService.Register\n\t/app/internal/service/user.service.go:59\nz-erp-internal-be/internal/controller.(*UserController).Register\n\t/app/internal/controller/user.controller.go:29\ngithub.com/gin-gonic/gin.(*Context).Next\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/context.go:185\ngithub.com/gin-gonic/gin.CustomRecoveryWithWriter.func1\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/recovery.go:102\ngithub.com/gin-gonic/gin.(*Context).Next\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/context.go:185\ngithub.com/gin-gonic/gin.LoggerWithConfig.func1\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/logger.go:249\ngithub.com/gin-gonic/gin.(*Context).Next\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/context.go:185\ngithub.com/gin-gonic/gin.(*Engine).handleHTTPRequest\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/gin.go:633\ngithub.com/gin-gonic/gin.(*Engine).ServeHTTP\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/gin.go:589\nnet/http.serverHandler.ServeHTTP\n\t/usr/local/go/src/net/http/server.go:2943\nnet/http.(*conn).serve\n\t/usr/local/go/src/net/http/server.go:2014"}
+{"level":"INFO","time":"2024-12-23T15:35:40.856Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-23T15:35:40.868Z","caller":"initialize/mysql.go:32","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-23T15:35:40.880Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"ERROR","time":"2024-12-23T15:35:45.195Z","caller":"service/user.service.go:60","msg":"Error redis","stacktrace":"z-erp-internal-be/internal/service.userService.Register\n\t/app/internal/service/user.service.go:60\nz-erp-internal-be/internal/controller.(*UserController).Register\n\t/app/internal/controller/user.controller.go:29\ngithub.com/gin-gonic/gin.(*Context).Next\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/context.go:185\ngithub.com/gin-gonic/gin.CustomRecoveryWithWriter.func1\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/recovery.go:102\ngithub.com/gin-gonic/gin.(*Context).Next\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/context.go:185\ngithub.com/gin-gonic/gin.LoggerWithConfig.func1\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/logger.go:249\ngithub.com/gin-gonic/gin.(*Context).Next\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/context.go:185\ngithub.com/gin-gonic/gin.(*Engine).handleHTTPRequest\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/gin.go:633\ngithub.com/gin-gonic/gin.(*Engine).ServeHTTP\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/gin.go:589\nnet/http.serverHandler.ServeHTTP\n\t/usr/local/go/src/net/http/server.go:2943\nnet/http.(*conn).serve\n\t/usr/local/go/src/net/http/server.go:2014"}
+{"level":"ERROR","time":"2024-12-23T15:35:46.596Z","caller":"service/user.service.go:60","msg":"Error redis","stacktrace":"z-erp-internal-be/internal/service.userService.Register\n\t/app/internal/service/user.service.go:60\nz-erp-internal-be/internal/controller.(*UserController).Register\n\t/app/internal/controller/user.controller.go:29\ngithub.com/gin-gonic/gin.(*Context).Next\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/context.go:185\ngithub.com/gin-gonic/gin.CustomRecoveryWithWriter.func1\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/recovery.go:102\ngithub.com/gin-gonic/gin.(*Context).Next\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/context.go:185\ngithub.com/gin-gonic/gin.LoggerWithConfig.func1\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/logger.go:249\ngithub.com/gin-gonic/gin.(*Context).Next\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/context.go:185\ngithub.com/gin-gonic/gin.(*Engine).handleHTTPRequest\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/gin.go:633\ngithub.com/gin-gonic/gin.(*Engine).ServeHTTP\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/gin.go:589\nnet/http.serverHandler.ServeHTTP\n\t/usr/local/go/src/net/http/server.go:2943\nnet/http.(*conn).serve\n\t/usr/local/go/src/net/http/server.go:2014"}
+{"level":"INFO","time":"2024-12-23T15:35:54.681Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-23T15:35:54.689Z","caller":"initialize/mysql.go:32","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-23T15:35:54.701Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"ERROR","time":"2024-12-23T15:35:55.360Z","caller":"service/user.service.go:60","msg":"Error redis","stacktrace":"z-erp-internal-be/internal/service.userService.Register\n\t/app/internal/service/user.service.go:60\nz-erp-internal-be/internal/controller.(*UserController).Register\n\t/app/internal/controller/user.controller.go:29\ngithub.com/gin-gonic/gin.(*Context).Next\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/context.go:185\ngithub.com/gin-gonic/gin.CustomRecoveryWithWriter.func1\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/recovery.go:102\ngithub.com/gin-gonic/gin.(*Context).Next\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/context.go:185\ngithub.com/gin-gonic/gin.LoggerWithConfig.func1\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/logger.go:249\ngithub.com/gin-gonic/gin.(*Context).Next\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/context.go:185\ngithub.com/gin-gonic/gin.(*Engine).handleHTTPRequest\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/gin.go:633\ngithub.com/gin-gonic/gin.(*Engine).ServeHTTP\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/gin.go:589\nnet/http.serverHandler.ServeHTTP\n\t/usr/local/go/src/net/http/server.go:2943\nnet/http.(*conn).serve\n\t/usr/local/go/src/net/http/server.go:2014"}
+{"level":"INFO","time":"2024-12-23T15:36:09.864Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-23T15:36:09.874Z","caller":"initialize/mysql.go:32","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-23T15:36:09.891Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-23T15:36:21.485Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-23T15:36:21.515Z","caller":"initialize/mysql.go:32","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-23T15:36:21.548Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"ERROR","time":"2024-12-23T15:36:21.583Z","caller":"sendto/sendto.go:42","msg":"SEND MAIL","stacktrace":"z-erp-internal-be/internal/utils/sendto.SendTextEmail\n\t/app/internal/utils/sendto/sendto.go:42\nz-erp-internal-be/internal/service.userService.Register\n\t/app/internal/service/user.service.go:67\nz-erp-internal-be/internal/controller.(*UserController).Register\n\t/app/internal/controller/user.controller.go:29\ngithub.com/gin-gonic/gin.(*Context).Next\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/context.go:185\ngithub.com/gin-gonic/gin.CustomRecoveryWithWriter.func1\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/recovery.go:102\ngithub.com/gin-gonic/gin.(*Context).Next\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/context.go:185\ngithub.com/gin-gonic/gin.LoggerWithConfig.func1\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/logger.go:249\ngithub.com/gin-gonic/gin.(*Context).Next\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/context.go:185\ngithub.com/gin-gonic/gin.(*Engine).handleHTTPRequest\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/gin.go:633\ngithub.com/gin-gonic/gin.(*Engine).ServeHTTP\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/gin.go:589\nnet/http.serverHandler.ServeHTTP\n\t/usr/local/go/src/net/http/server.go:2943\nnet/http.(*conn).serve\n\t/usr/local/go/src/net/http/server.go:2014"}
+{"level":"INFO","time":"2024-12-23T15:37:00.488Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-23T15:37:00.497Z","caller":"initialize/mysql.go:32","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-23T15:37:00.552Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"ERROR","time":"2024-12-23T15:37:01.262Z","caller":"sendto/sendto.go:42","msg":"SEND MAIL","stacktrace":"z-erp-internal-be/internal/utils/sendto.SendTextEmail\n\t/app/internal/utils/sendto/sendto.go:42\nz-erp-internal-be/internal/service.userService.Register\n\t/app/internal/service/user.service.go:66\nz-erp-internal-be/internal/controller.(*UserController).Register\n\t/app/internal/controller/user.controller.go:29\ngithub.com/gin-gonic/gin.(*Context).Next\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/context.go:185\ngithub.com/gin-gonic/gin.CustomRecoveryWithWriter.func1\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/recovery.go:102\ngithub.com/gin-gonic/gin.(*Context).Next\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/context.go:185\ngithub.com/gin-gonic/gin.LoggerWithConfig.func1\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/logger.go:249\ngithub.com/gin-gonic/gin.(*Context).Next\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/context.go:185\ngithub.com/gin-gonic/gin.(*Engine).handleHTTPRequest\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/gin.go:633\ngithub.com/gin-gonic/gin.(*Engine).ServeHTTP\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/gin.go:589\nnet/http.serverHandler.ServeHTTP\n\t/usr/local/go/src/net/http/server.go:2943\nnet/http.(*conn).serve\n\t/usr/local/go/src/net/http/server.go:2014"}
+{"level":"INFO","time":"2024-12-23T15:37:39.959Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-23T15:37:39.972Z","caller":"initialize/mysql.go:32","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-23T15:37:40.006Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-23T15:37:55.949Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-23T15:37:56.156Z","caller":"initialize/mysql.go:32","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-23T15:37:56.178Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-23T15:38:02.451Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-23T15:38:02.459Z","caller":"initialize/mysql.go:32","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-23T15:38:02.468Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-23T15:38:19.874Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-23T15:38:19.878Z","caller":"initialize/mysql.go:32","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-23T15:38:19.893Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-23T15:40:25.853Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-23T15:40:25.861Z","caller":"initialize/mysql.go:32","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-23T15:40:25.870Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-23T15:49:32.634Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-23T15:49:32.661Z","caller":"initialize/mysql.go:32","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-23T15:49:32.688Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-23T15:51:53.964Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-23T15:51:53.980Z","caller":"initialize/mysql.go:32","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-23T15:51:54.023Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-23T15:54:33.321Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-23T15:54:33.333Z","caller":"initialize/mysql.go:32","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-23T15:54:33.346Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-23T15:54:46.245Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-23T15:54:46.255Z","caller":"initialize/mysql.go:32","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-23T15:54:46.265Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-23T15:54:58.616Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-23T15:54:58.622Z","caller":"initialize/mysql.go:32","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-23T15:54:58.632Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-23T15:55:10.636Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-23T15:55:10.648Z","caller":"initialize/mysql.go:32","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-23T15:55:10.668Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-23T15:56:20.936Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-23T15:56:20.946Z","caller":"initialize/mysql.go:32","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-23T15:56:20.955Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-24T05:42:19.202Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-24T05:42:19.277Z","caller":"initialize/mysql.go:32","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-24T05:42:19.358Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-24T05:54:32.565Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-24T05:54:32.636Z","caller":"initialize/mysql.go:32","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-24T05:54:32.693Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-24T05:55:29.133Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-24T05:55:29.141Z","caller":"initialize/mysql.go:32","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-24T05:55:29.161Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-24T05:55:54.727Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-24T05:55:54.737Z","caller":"initialize/mysql.go:32","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-24T05:55:54.760Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-24T05:57:31.363Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-24T05:57:31.479Z","caller":"initialize/mysql.go:32","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-24T05:57:31.493Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-24T06:00:14.816Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-24T06:00:14.827Z","caller":"initialize/mysql.go:32","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-24T06:00:14.840Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-24T06:00:22.627Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-24T06:00:22.635Z","caller":"initialize/mysql.go:32","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-24T06:00:22.660Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-24T06:03:35.729Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-24T06:03:35.738Z","caller":"initialize/mysql.go:32","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-24T06:03:35.749Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-24T06:03:40.129Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-24T06:03:40.138Z","caller":"initialize/mysql.go:32","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-24T06:03:40.150Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-24T06:03:48.017Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-24T06:03:48.022Z","caller":"initialize/mysql.go:32","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-24T06:03:48.033Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-24T13:50:14.975Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-24T13:50:14.996Z","caller":"initialize/mysql.go:32","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-24T13:50:15.090Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-24T13:53:07.387Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-24T13:53:07.396Z","caller":"initialize/mysql.go:32","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-24T13:53:07.450Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-24T13:54:00.885Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-24T13:54:00.886Z","caller":"initialize/mysqlc.go:29","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-24T13:54:31.262Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-24T13:54:31.262Z","caller":"initialize/mysqlc.go:29","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-24T13:54:43.046Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-24T13:54:43.046Z","caller":"initialize/mysqlc.go:29","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-24T13:54:43.051Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-24T13:55:16.954Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-24T13:55:16.956Z","caller":"initialize/mysqlc.go:29","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-24T13:55:16.966Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-24T13:56:52.963Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-24T13:56:52.964Z","caller":"initialize/mysqlc.go:29","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-24T13:56:52.978Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-24T13:57:31.046Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-24T13:57:31.046Z","caller":"initialize/mysqlc.go:29","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-24T13:57:31.050Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-24T13:58:24.953Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-24T13:58:24.954Z","caller":"initialize/mysqlc.go:29","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-24T13:58:24.960Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-24T13:58:28.281Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-24T13:58:28.281Z","caller":"initialize/mysqlc.go:29","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-24T13:58:28.339Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-24T14:00:24.041Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-24T14:00:24.043Z","caller":"initialize/mysqlc.go:29","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-24T14:00:24.049Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-24T15:44:41.374Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-24T15:44:41.398Z","caller":"initialize/mysqlc.go:29","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-24T15:44:41.490Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-24T15:56:36.572Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-24T15:56:36.578Z","caller":"initialize/mysqlc.go:29","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-24T15:56:36.586Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-24T15:57:41.473Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-24T15:57:41.473Z","caller":"initialize/mysqlc.go:29","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-24T15:57:41.477Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-24T15:58:44.069Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-24T15:58:44.070Z","caller":"initialize/mysqlc.go:29","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-24T15:58:44.074Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-24T16:55:15.664Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-24T16:55:15.666Z","caller":"initialize/mysqlc.go:29","msg":"Initializing  MySql Successfully"}
+{"level":"ERROR","time":"2024-12-24T16:55:15.827Z","caller":"initialize/redis.go:26","msg":"Redis connection error","error":"dial tcp: lookup redis_container on 127.0.0.11:53: no such host","stacktrace":"z-erp-internal-be/internal/initialize.InitRedis\n\t/app/internal/initialize/redis.go:26\nz-erp-internal-be/internal/initialize.Run\n\t/app/internal/initialize/run.go:21\nmain.main\n\t/app/cmd/server/main.go:8\nruntime.main\n\t/usr/local/go/src/runtime/proc.go:272"}
+{"level":"INFO","time":"2024-12-24T16:56:26.946Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-24T16:56:26.947Z","caller":"initialize/mysqlc.go:29","msg":"Initializing  MySql Successfully"}
+{"level":"ERROR","time":"2024-12-24T16:56:27.185Z","caller":"initialize/redis.go:26","msg":"Redis connection error","error":"dial tcp: lookup redis on 127.0.0.11:53: no such host","stacktrace":"z-erp-internal-be/internal/initialize.InitRedis\n\t/app/internal/initialize/redis.go:26\nz-erp-internal-be/internal/initialize.Run\n\t/app/internal/initialize/run.go:21\nmain.main\n\t/app/cmd/server/main.go:8\nruntime.main\n\t/usr/local/go/src/runtime/proc.go:272"}
+{"level":"INFO","time":"2024-12-24T16:56:50.461Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-24T16:56:50.462Z","caller":"initialize/mysqlc.go:29","msg":"Initializing  MySql Successfully"}
+{"level":"ERROR","time":"2024-12-24T16:56:50.546Z","caller":"initialize/redis.go:26","msg":"Redis connection error","error":"dial tcp: lookup redis on 127.0.0.11:53: no such host","stacktrace":"z-erp-internal-be/internal/initialize.InitRedis\n\t/app/internal/initialize/redis.go:26\nz-erp-internal-be/internal/initialize.Run\n\t/app/internal/initialize/run.go:21\nmain.main\n\t/app/cmd/server/main.go:8\nruntime.main\n\t/usr/local/go/src/runtime/proc.go:272"}
+{"level":"INFO","time":"2024-12-24T16:57:27.762Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-24T16:57:27.763Z","caller":"initialize/mysqlc.go:29","msg":"Initializing  MySql Successfully"}
+{"level":"ERROR","time":"2024-12-24T16:57:27.847Z","caller":"initialize/redis.go:26","msg":"Redis connection error","error":"dial tcp: lookup redis on 127.0.0.11:53: no such host","stacktrace":"z-erp-internal-be/internal/initialize.InitRedis\n\t/app/internal/initialize/redis.go:26\nz-erp-internal-be/internal/initialize.Run\n\t/app/internal/initialize/run.go:21\nmain.main\n\t/app/cmd/server/main.go:8\nruntime.main\n\t/usr/local/go/src/runtime/proc.go:272"}
+{"level":"INFO","time":"2024-12-24T16:58:36.880Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-24T16:58:36.881Z","caller":"initialize/mysqlc.go:29","msg":"Initializing  MySql Successfully"}
+{"level":"ERROR","time":"2024-12-24T16:58:37.024Z","caller":"initialize/redis.go:28","msg":"Redis connection error","error":"dial tcp: lookup redis on 127.0.0.11:53: no such host","stacktrace":"z-erp-internal-be/internal/initialize.InitRedis\n\t/app/internal/initialize/redis.go:28\nz-erp-internal-be/internal/initialize.Run\n\t/app/internal/initialize/run.go:21\nmain.main\n\t/app/cmd/server/main.go:8\nruntime.main\n\t/usr/local/go/src/runtime/proc.go:272"}
+{"level":"INFO","time":"2024-12-24T16:58:53.274Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-24T16:58:53.274Z","caller":"initialize/mysqlc.go:29","msg":"Initializing  MySql Successfully"}
+{"level":"ERROR","time":"2024-12-24T16:58:53.357Z","caller":"initialize/redis.go:28","msg":"Redis connection error","error":"dial tcp: lookup redis on 127.0.0.11:53: no such host","stacktrace":"z-erp-internal-be/internal/initialize.InitRedis\n\t/app/internal/initialize/redis.go:28\nz-erp-internal-be/internal/initialize.Run\n\t/app/internal/initialize/run.go:21\nmain.main\n\t/app/cmd/server/main.go:8\nruntime.main\n\t/usr/local/go/src/runtime/proc.go:272"}
+{"level":"INFO","time":"2024-12-24T16:59:53.641Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-24T16:59:53.642Z","caller":"initialize/mysqlc.go:29","msg":"Initializing  MySql Successfully"}
+{"level":"ERROR","time":"2024-12-24T16:59:53.722Z","caller":"initialize/redis.go:28","msg":"Redis connection error","error":"dial tcp: lookup redis on 127.0.0.11:53: no such host","stacktrace":"z-erp-internal-be/internal/initialize.InitRedis\n\t/app/internal/initialize/redis.go:28\nz-erp-internal-be/internal/initialize.Run\n\t/app/internal/initialize/run.go:21\nmain.main\n\t/app/cmd/server/main.go:8\nruntime.main\n\t/usr/local/go/src/runtime/proc.go:272"}
+{"level":"ERROR","time":"2024-12-24T17:00:40.097Z","caller":"service/user.service.go:63","msg":"Error redis","error":"dial tcp: lookup redis on 127.0.0.11:53: no such host","stacktrace":"z-erp-internal-be/internal/service.userService.Register\n\t/app/internal/service/user.service.go:63\nz-erp-internal-be/internal/controller.(*UserController).Register\n\t/app/internal/controller/user.controller.go:29\ngithub.com/gin-gonic/gin.(*Context).Next\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/context.go:185\ngithub.com/gin-gonic/gin.CustomRecoveryWithWriter.func1\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/recovery.go:102\ngithub.com/gin-gonic/gin.(*Context).Next\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/context.go:185\ngithub.com/gin-gonic/gin.LoggerWithConfig.func1\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/logger.go:249\ngithub.com/gin-gonic/gin.(*Context).Next\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/context.go:185\ngithub.com/gin-gonic/gin.(*Engine).handleHTTPRequest\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/gin.go:633\ngithub.com/gin-gonic/gin.(*Engine).ServeHTTP\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/gin.go:589\nnet/http.serverHandler.ServeHTTP\n\t/usr/local/go/src/net/http/server.go:3210\nnet/http.(*conn).serve\n\t/usr/local/go/src/net/http/server.go:2092"}
+{"level":"INFO","time":"2024-12-24T17:11:41.108Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-24T17:11:41.111Z","caller":"initialize/mysqlc.go:29","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-24T17:11:41.128Z","caller":"initialize/redis.go:51","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-24T17:30:15.735Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-24T17:30:15.737Z","caller":"initialize/mysqlc.go:29","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-24T17:30:15.746Z","caller":"initialize/redis.go:51","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-26T13:56:22.953Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-26T13:56:22.956Z","caller":"initialize/mysqlc.go:29","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-26T13:56:22.963Z","caller":"initialize/redis.go:51","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-26T14:05:57.163Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-26T14:05:57.164Z","caller":"initialize/mysqlc.go:29","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-26T14:05:57.169Z","caller":"initialize/redis.go:51","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-26T14:06:13.386Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-26T14:06:13.387Z","caller":"initialize/mysqlc.go:29","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-26T14:06:13.391Z","caller":"initialize/redis.go:51","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-26T14:07:20.261Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-26T14:07:20.262Z","caller":"initialize/mysqlc.go:29","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-26T14:07:20.267Z","caller":"initialize/redis.go:51","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-26T14:09:58.958Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-26T14:09:58.960Z","caller":"initialize/mysqlc.go:29","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-26T14:09:58.964Z","caller":"initialize/redis.go:51","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-26T14:11:29.359Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-26T14:11:29.361Z","caller":"initialize/mysqlc.go:29","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-26T14:11:29.365Z","caller":"initialize/redis.go:51","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-26T14:12:16.464Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-26T14:12:16.465Z","caller":"initialize/mysqlc.go:29","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-26T14:12:16.475Z","caller":"initialize/redis.go:51","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-26T14:13:14.571Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-26T14:13:14.572Z","caller":"initialize/mysqlc.go:29","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-26T14:13:14.577Z","caller":"initialize/redis.go:51","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-26T14:20:01.068Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-26T14:20:01.069Z","caller":"initialize/mysqlc.go:29","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-26T14:20:01.072Z","caller":"initialize/redis.go:51","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-26T14:20:37.031Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-26T14:20:37.033Z","caller":"initialize/mysqlc.go:29","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-26T14:20:37.038Z","caller":"initialize/redis.go:51","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-26T14:21:25.263Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-26T14:21:25.263Z","caller":"initialize/mysqlc.go:29","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-26T14:21:25.267Z","caller":"initialize/redis.go:51","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-26T14:22:46.131Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-26T14:22:46.132Z","caller":"initialize/mysqlc.go:29","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-26T14:22:46.143Z","caller":"initialize/redis.go:51","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-26T14:22:59.765Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-26T14:22:59.766Z","caller":"initialize/mysqlc.go:29","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-26T14:22:59.769Z","caller":"initialize/redis.go:51","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-26T14:25:33.030Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-26T14:25:33.033Z","caller":"initialize/mysqlc.go:29","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-26T14:25:33.042Z","caller":"initialize/redis.go:51","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-26T14:25:38.751Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-26T14:25:38.752Z","caller":"initialize/mysqlc.go:29","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-26T14:25:38.757Z","caller":"initialize/redis.go:51","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-26T14:25:56.421Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-26T14:25:56.422Z","caller":"initialize/mysqlc.go:29","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-26T14:25:56.425Z","caller":"initialize/redis.go:51","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-26T14:26:12.718Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-26T14:26:12.719Z","caller":"initialize/mysqlc.go:29","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-26T14:26:12.723Z","caller":"initialize/redis.go:51","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-26T14:26:39.954Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-26T14:26:39.955Z","caller":"initialize/mysqlc.go:29","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-26T14:26:39.958Z","caller":"initialize/redis.go:51","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-26T14:29:22.352Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-26T14:29:22.353Z","caller":"initialize/mysqlc.go:29","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-26T14:29:22.356Z","caller":"initialize/redis.go:51","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-26T14:29:48.714Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-26T14:29:48.714Z","caller":"initialize/mysqlc.go:29","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-26T14:29:48.718Z","caller":"initialize/redis.go:51","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-26T14:30:28.114Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-26T14:30:28.117Z","caller":"initialize/mysqlc.go:29","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-26T14:30:28.121Z","caller":"initialize/redis.go:51","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-26T14:30:48.233Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-26T14:30:48.234Z","caller":"initialize/mysqlc.go:29","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-26T14:30:48.240Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-26T14:31:19.850Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-26T14:31:19.850Z","caller":"initialize/mysqlc.go:29","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-26T14:31:19.854Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-26T14:32:29.147Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-26T14:32:29.148Z","caller":"initialize/mysqlc.go:29","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-26T14:32:29.152Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-26T14:34:58.024Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-26T14:34:58.026Z","caller":"initialize/mysqlc.go:29","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-26T14:34:58.031Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-26T14:35:27.012Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-26T14:35:27.012Z","caller":"initialize/mysqlc.go:29","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-26T14:35:27.016Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-26T14:35:39.021Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-26T14:35:39.022Z","caller":"initialize/mysqlc.go:29","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-26T14:35:39.039Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-26T14:35:56.834Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-26T14:35:56.835Z","caller":"initialize/mysqlc.go:29","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-26T14:35:56.839Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-26T14:37:44.530Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-26T14:37:44.531Z","caller":"initialize/mysqlc.go:29","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-26T14:37:44.534Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-26T14:38:03.718Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-26T14:38:03.719Z","caller":"initialize/mysqlc.go:29","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-26T14:38:03.723Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-26T14:39:24.602Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-26T14:39:24.603Z","caller":"initialize/mysqlc.go:29","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-26T14:39:24.606Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-26T14:39:39.105Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-26T14:39:39.107Z","caller":"initialize/mysqlc.go:29","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-26T14:39:39.112Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-26T14:44:42.285Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-26T14:44:42.286Z","caller":"initialize/mysqlc.go:29","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-26T14:44:42.292Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-30T01:32:56.436Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-30T01:32:56.438Z","caller":"initialize/mysqlc.go:28","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-30T01:32:56.461Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-30T03:57:50.517Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-30T03:57:50.520Z","caller":"initialize/mysqlc.go:28","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-30T03:57:50.603Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-30T04:04:01.581Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-30T04:04:01.583Z","caller":"initialize/mysqlc.go:28","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-30T04:04:01.592Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-30T04:06:03.509Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-30T04:06:03.511Z","caller":"initialize/mysqlc.go:28","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-30T04:06:03.570Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-30T04:13:28.568Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-30T04:13:28.569Z","caller":"initialize/mysqlc.go:28","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-30T04:13:28.580Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-30T04:13:34.775Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-30T04:13:34.776Z","caller":"initialize/mysqlc.go:28","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-30T04:13:34.780Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-30T13:30:44.813Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-30T13:30:44.818Z","caller":"initialize/mysqlc.go:28","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-30T13:30:44.843Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-30T14:06:10.840Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-30T14:06:10.848Z","caller":"initialize/mysqlc.go:28","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-30T14:06:10.863Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-30T14:08:25.230Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-30T14:08:25.234Z","caller":"initialize/mysqlc.go:28","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-30T14:08:25.251Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-30T14:09:40.939Z","caller":"initialize/run.go:15","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-30T14:09:40.940Z","caller":"initialize/mysqlc.go:28","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-30T14:09:40.945Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-31T01:27:28.517Z","caller":"initialize/run.go:16","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-31T01:27:28.522Z","caller":"initialize/mysqlc.go:28","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-31T01:27:28.529Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-31T02:27:05.654Z","caller":"initialize/run.go:16","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-31T02:27:05.656Z","caller":"initialize/mysqlc.go:28","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-31T02:27:05.673Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-31T02:28:38.749Z","caller":"initialize/run.go:16","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-31T02:28:38.768Z","caller":"initialize/mysqlc.go:28","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-31T02:28:38.841Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-31T02:28:49.434Z","caller":"initialize/run.go:16","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-31T02:28:49.436Z","caller":"initialize/mysqlc.go:28","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-31T02:28:49.441Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-31T02:31:46.766Z","caller":"initialize/run.go:16","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-31T02:31:46.771Z","caller":"initialize/mysqlc.go:28","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-31T02:31:46.791Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-31T02:43:45.635Z","caller":"initialize/run.go:16","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-31T02:43:45.638Z","caller":"initialize/mysqlc.go:28","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-31T02:43:45.649Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-31T02:45:39.147Z","caller":"initialize/run.go:16","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-31T02:45:39.149Z","caller":"initialize/mysqlc.go:28","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-31T02:45:39.155Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-31T02:46:12.112Z","caller":"initialize/run.go:16","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-31T02:46:12.113Z","caller":"initialize/mysqlc.go:28","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-31T02:46:12.118Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-31T02:46:53.644Z","caller":"initialize/run.go:16","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-31T02:46:53.645Z","caller":"initialize/mysqlc.go:28","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-31T02:46:53.650Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-31T06:22:24.291Z","caller":"initialize/run.go:16","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-31T06:22:24.293Z","caller":"initialize/mysqlc.go:28","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-31T06:22:24.301Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-31T06:59:48.921Z","caller":"initialize/run.go:16","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-31T06:59:48.923Z","caller":"initialize/mysqlc.go:28","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-31T06:59:48.934Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-31T07:00:16.533Z","caller":"initialize/run.go:16","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-31T07:00:16.534Z","caller":"initialize/mysqlc.go:28","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-31T07:00:16.537Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-31T07:20:34.384Z","caller":"initialize/run.go:16","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-31T07:20:34.386Z","caller":"initialize/mysqlc.go:28","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-31T07:20:34.394Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-31T07:50:37.103Z","caller":"initialize/run.go:16","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-31T07:50:37.104Z","caller":"initialize/mysqlc.go:28","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-31T07:50:37.120Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-31T07:53:26.540Z","caller":"initialize/run.go:16","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-31T07:53:26.541Z","caller":"initialize/mysqlc.go:28","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-31T07:53:26.596Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-31T14:54:06.771Z","caller":"initialize/run.go:16","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-31T14:54:06.777Z","caller":"initialize/mysqlc.go:28","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-31T14:54:06.796Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-31T14:57:20.242Z","caller":"initialize/run.go:16","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-31T14:57:20.243Z","caller":"initialize/mysqlc.go:28","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-31T14:57:20.261Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-31T14:58:11.061Z","caller":"initialize/run.go:16","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-31T14:58:11.063Z","caller":"initialize/mysqlc.go:28","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-31T14:58:11.068Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-31T14:58:26.962Z","caller":"initialize/run.go:16","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-31T14:58:26.963Z","caller":"initialize/mysqlc.go:28","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-31T14:58:26.966Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-31T14:58:56.967Z","caller":"initialize/run.go:16","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-31T14:58:56.968Z","caller":"initialize/mysqlc.go:28","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-31T14:58:56.971Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-31T14:59:07.636Z","caller":"initialize/run.go:16","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-31T14:59:07.637Z","caller":"initialize/mysqlc.go:28","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-31T14:59:07.645Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-31T15:02:26.942Z","caller":"initialize/run.go:16","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-31T15:02:26.943Z","caller":"initialize/mysqlc.go:28","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-31T15:02:26.945Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-31T15:03:16.747Z","caller":"initialize/run.go:16","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-31T15:03:16.749Z","caller":"initialize/mysqlc.go:28","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-31T15:03:16.819Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-31T15:03:28.025Z","caller":"initialize/run.go:16","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-31T15:03:28.027Z","caller":"initialize/mysqlc.go:28","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-31T15:03:28.032Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-31T15:03:45.826Z","caller":"initialize/run.go:16","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-31T15:03:45.831Z","caller":"initialize/mysqlc.go:28","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-31T15:03:46.032Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-31T15:03:47.645Z","caller":"initialize/run.go:16","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-31T15:03:47.646Z","caller":"initialize/mysqlc.go:28","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-31T15:03:47.651Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-31T15:04:50.925Z","caller":"initialize/run.go:16","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-31T15:04:50.926Z","caller":"initialize/mysqlc.go:28","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-31T15:04:50.935Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-31T15:05:11.631Z","caller":"initialize/run.go:16","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-31T15:05:11.716Z","caller":"initialize/mysqlc.go:28","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-31T15:05:11.728Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-31T15:05:14.344Z","caller":"initialize/run.go:16","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-31T15:05:14.418Z","caller":"initialize/mysqlc.go:28","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-31T15:05:14.424Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-31T15:05:23.252Z","caller":"initialize/run.go:16","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-31T15:05:23.253Z","caller":"initialize/mysqlc.go:28","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-31T15:05:23.319Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-31T15:06:57.129Z","caller":"initialize/run.go:16","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-31T15:06:57.129Z","caller":"initialize/mysqlc.go:28","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-31T15:06:57.131Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-31T15:06:57.449Z","caller":"initialize/run.go:16","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-31T15:06:57.506Z","caller":"initialize/mysqlc.go:28","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-31T15:06:57.509Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-31T15:07:12.918Z","caller":"initialize/run.go:16","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-31T15:07:12.918Z","caller":"initialize/mysqlc.go:28","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-31T15:07:12.923Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-31T15:07:19.637Z","caller":"initialize/run.go:16","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-31T15:07:19.638Z","caller":"initialize/mysqlc.go:28","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-31T15:07:19.705Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-31T15:07:30.509Z","caller":"initialize/run.go:16","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-31T15:07:30.511Z","caller":"initialize/mysqlc.go:28","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-31T15:07:30.519Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-31T15:07:33.834Z","caller":"initialize/run.go:16","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-31T15:07:33.835Z","caller":"initialize/mysqlc.go:28","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-31T15:07:33.840Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-31T15:07:55.836Z","caller":"initialize/run.go:16","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-31T15:07:55.836Z","caller":"initialize/mysqlc.go:28","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-31T15:07:55.840Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-31T15:08:03.622Z","caller":"initialize/run.go:16","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-31T15:08:03.622Z","caller":"initialize/mysqlc.go:28","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-31T15:08:03.625Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-31T15:09:07.927Z","caller":"initialize/run.go:16","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-31T15:09:07.928Z","caller":"initialize/mysqlc.go:28","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-31T15:09:07.936Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-31T15:09:41.085Z","caller":"initialize/run.go:16","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-31T15:09:41.086Z","caller":"initialize/mysqlc.go:28","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-31T15:09:41.094Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-31T15:09:45.211Z","caller":"initialize/run.go:16","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-31T15:09:45.211Z","caller":"initialize/mysqlc.go:28","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-31T15:09:45.216Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-31T15:10:54.928Z","caller":"initialize/run.go:16","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-31T15:10:54.929Z","caller":"initialize/mysqlc.go:28","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-31T15:10:54.932Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-31T15:14:02.812Z","caller":"initialize/run.go:16","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-31T15:14:02.815Z","caller":"initialize/mysqlc.go:28","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-31T15:14:02.829Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"ERROR","time":"2024-12-31T15:14:14.194Z","caller":"auth/login_controller.go:35","msg":"Error verifying OTP","error":"redis: nil","stacktrace":"z-erp-internal-be/internal/controller/auth.(*cUserLogin).VerifyOTP\n\t/app/internal/controller/auth/login_controller.go:35\ngithub.com/gin-gonic/gin.(*Context).Next\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/context.go:185\ngithub.com/gin-gonic/gin.CustomRecoveryWithWriter.func1\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/recovery.go:102\ngithub.com/gin-gonic/gin.(*Context).Next\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/context.go:185\ngithub.com/gin-gonic/gin.LoggerWithConfig.func1\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/logger.go:249\ngithub.com/gin-gonic/gin.(*Context).Next\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/context.go:185\ngithub.com/gin-gonic/gin.(*Engine).handleHTTPRequest\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/gin.go:633\ngithub.com/gin-gonic/gin.(*Engine).ServeHTTP\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/gin.go:589\nnet/http.serverHandler.ServeHTTP\n\t/usr/local/go/src/net/http/server.go:3210\nnet/http.(*conn).serve\n\t/usr/local/go/src/net/http/server.go:2092"}
+{"level":"ERROR","time":"2024-12-31T15:14:24.647Z","caller":"auth/login_controller.go:35","msg":"Error verifying OTP","error":"redis: nil","stacktrace":"z-erp-internal-be/internal/controller/auth.(*cUserLogin).VerifyOTP\n\t/app/internal/controller/auth/login_controller.go:35\ngithub.com/gin-gonic/gin.(*Context).Next\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/context.go:185\ngithub.com/gin-gonic/gin.CustomRecoveryWithWriter.func1\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/recovery.go:102\ngithub.com/gin-gonic/gin.(*Context).Next\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/context.go:185\ngithub.com/gin-gonic/gin.LoggerWithConfig.func1\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/logger.go:249\ngithub.com/gin-gonic/gin.(*Context).Next\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/context.go:185\ngithub.com/gin-gonic/gin.(*Engine).handleHTTPRequest\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/gin.go:633\ngithub.com/gin-gonic/gin.(*Engine).ServeHTTP\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/gin.go:589\nnet/http.serverHandler.ServeHTTP\n\t/usr/local/go/src/net/http/server.go:3210\nnet/http.(*conn).serve\n\t/usr/local/go/src/net/http/server.go:2092"}
+{"level":"ERROR","time":"2024-12-31T15:17:16.220Z","caller":"auth/login_controller.go:82","msg":"Error registering user OTP","error":"Error 1062 (23000): Duplicate entry 'teuan@gmail.com' for key 'crm_user_verifies.unique_verify_key'","stacktrace":"z-erp-internal-be/internal/controller/auth.(*cUserLogin).Register\n\t/app/internal/controller/auth/login_controller.go:82\ngithub.com/gin-gonic/gin.(*Context).Next\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/context.go:185\ngithub.com/gin-gonic/gin.CustomRecoveryWithWriter.func1\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/recovery.go:102\ngithub.com/gin-gonic/gin.(*Context).Next\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/context.go:185\ngithub.com/gin-gonic/gin.LoggerWithConfig.func1\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/logger.go:249\ngithub.com/gin-gonic/gin.(*Context).Next\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/context.go:185\ngithub.com/gin-gonic/gin.(*Engine).handleHTTPRequest\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/gin.go:633\ngithub.com/gin-gonic/gin.(*Engine).ServeHTTP\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/gin.go:589\nnet/http.serverHandler.ServeHTTP\n\t/usr/local/go/src/net/http/server.go:3210\nnet/http.(*conn).serve\n\t/usr/local/go/src/net/http/server.go:2092"}
+{"level":"INFO","time":"2024-12-31T15:18:38.915Z","caller":"initialize/run.go:16","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-31T15:18:38.916Z","caller":"initialize/mysqlc.go:28","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-31T15:18:38.921Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"ERROR","time":"2024-12-31T15:18:47.398Z","caller":"auth/login_controller.go:82","msg":"Error registering user OTP","error":"Error 1062 (23000): Duplicate entry 'teuan@gmail.com' for key 'crm_user_verifies.unique_verify_key'","stacktrace":"z-erp-internal-be/internal/controller/auth.(*cUserLogin).Register\n\t/app/internal/controller/auth/login_controller.go:82\ngithub.com/gin-gonic/gin.(*Context).Next\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/context.go:185\ngithub.com/gin-gonic/gin.CustomRecoveryWithWriter.func1\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/recovery.go:102\ngithub.com/gin-gonic/gin.(*Context).Next\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/context.go:185\ngithub.com/gin-gonic/gin.LoggerWithConfig.func1\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/logger.go:249\ngithub.com/gin-gonic/gin.(*Context).Next\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/context.go:185\ngithub.com/gin-gonic/gin.(*Engine).handleHTTPRequest\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/gin.go:633\ngithub.com/gin-gonic/gin.(*Engine).ServeHTTP\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/gin.go:589\nnet/http.serverHandler.ServeHTTP\n\t/usr/local/go/src/net/http/server.go:3210\nnet/http.(*conn).serve\n\t/usr/local/go/src/net/http/server.go:2092"}
+{"level":"INFO","time":"2024-12-31T15:19:54.001Z","caller":"initialize/run.go:16","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-31T15:19:54.004Z","caller":"initialize/mysqlc.go:28","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-31T15:19:54.009Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-31T15:20:11.596Z","caller":"initialize/run.go:16","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-31T15:20:11.596Z","caller":"initialize/mysqlc.go:28","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-31T15:20:11.612Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"ERROR","time":"2024-12-31T15:20:36.123Z","caller":"auth/login_controller.go:82","msg":"Error registering user OTP","error":"Error 1062 (23000): Duplicate entry 'teuan@gmail.com' for key 'crm_user_verifies.unique_verify_key'","stacktrace":"z-erp-internal-be/internal/controller/auth.(*cUserLogin).Register\n\t/app/internal/controller/auth/login_controller.go:82\ngithub.com/gin-gonic/gin.(*Context).Next\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/context.go:185\ngithub.com/gin-gonic/gin.CustomRecoveryWithWriter.func1\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/recovery.go:102\ngithub.com/gin-gonic/gin.(*Context).Next\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/context.go:185\ngithub.com/gin-gonic/gin.LoggerWithConfig.func1\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/logger.go:249\ngithub.com/gin-gonic/gin.(*Context).Next\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/context.go:185\ngithub.com/gin-gonic/gin.(*Engine).handleHTTPRequest\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/gin.go:633\ngithub.com/gin-gonic/gin.(*Engine).ServeHTTP\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/gin.go:589\nnet/http.serverHandler.ServeHTTP\n\t/usr/local/go/src/net/http/server.go:3210\nnet/http.(*conn).serve\n\t/usr/local/go/src/net/http/server.go:2092"}
+{"level":"ERROR","time":"2024-12-31T15:22:44.430Z","caller":"auth/login_controller.go:35","msg":"Error verifying OTP","error":"redis: nil","stacktrace":"z-erp-internal-be/internal/controller/auth.(*cUserLogin).VerifyOTP\n\t/app/internal/controller/auth/login_controller.go:35\ngithub.com/gin-gonic/gin.(*Context).Next\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/context.go:185\ngithub.com/gin-gonic/gin.CustomRecoveryWithWriter.func1\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/recovery.go:102\ngithub.com/gin-gonic/gin.(*Context).Next\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/context.go:185\ngithub.com/gin-gonic/gin.LoggerWithConfig.func1\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/logger.go:249\ngithub.com/gin-gonic/gin.(*Context).Next\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/context.go:185\ngithub.com/gin-gonic/gin.(*Engine).handleHTTPRequest\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/gin.go:633\ngithub.com/gin-gonic/gin.(*Engine).ServeHTTP\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/gin.go:589\nnet/http.serverHandler.ServeHTTP\n\t/usr/local/go/src/net/http/server.go:3210\nnet/http.(*conn).serve\n\t/usr/local/go/src/net/http/server.go:2092"}
+{"level":"ERROR","time":"2024-12-31T15:22:46.628Z","caller":"auth/login_controller.go:35","msg":"Error verifying OTP","error":"redis: nil","stacktrace":"z-erp-internal-be/internal/controller/auth.(*cUserLogin).VerifyOTP\n\t/app/internal/controller/auth/login_controller.go:35\ngithub.com/gin-gonic/gin.(*Context).Next\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/context.go:185\ngithub.com/gin-gonic/gin.CustomRecoveryWithWriter.func1\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/recovery.go:102\ngithub.com/gin-gonic/gin.(*Context).Next\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/context.go:185\ngithub.com/gin-gonic/gin.LoggerWithConfig.func1\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/logger.go:249\ngithub.com/gin-gonic/gin.(*Context).Next\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/context.go:185\ngithub.com/gin-gonic/gin.(*Engine).handleHTTPRequest\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/gin.go:633\ngithub.com/gin-gonic/gin.(*Engine).ServeHTTP\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/gin.go:589\nnet/http.serverHandler.ServeHTTP\n\t/usr/local/go/src/net/http/server.go:3210\nnet/http.(*conn).serve\n\t/usr/local/go/src/net/http/server.go:2092"}
+{"level":"INFO","time":"2024-12-31T15:23:11.910Z","caller":"initialize/run.go:16","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-31T15:23:11.911Z","caller":"initialize/mysqlc.go:28","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-31T15:23:11.933Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-31T15:46:05.675Z","caller":"initialize/run.go:16","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-31T15:46:05.676Z","caller":"initialize/mysqlc.go:28","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-31T15:46:05.690Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2024-12-31T15:46:35.495Z","caller":"initialize/run.go:16","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2024-12-31T15:46:35.495Z","caller":"initialize/mysqlc.go:28","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2024-12-31T15:46:35.502Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2025-01-03T01:33:01.506Z","caller":"initialize/run.go:16","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2025-01-03T01:33:01.508Z","caller":"initialize/mysqlc.go:28","msg":"Initializing  MySql Successfully"}
+{"level":"ERROR","time":"2025-01-03T01:33:01.651Z","caller":"initialize/redis.go:26","msg":"Redis connection error","error":"dial tcp: lookup redis_container on 127.0.0.11:53: no such host","stacktrace":"z-erp-internal-be/internal/initialize.InitRedis\n\t/app/internal/initialize/redis.go:26\nz-erp-internal-be/internal/initialize.Run\n\t/app/internal/initialize/run.go:24\nmain.main\n\t/app/cmd/server/main.go:33\nruntime.main\n\t/usr/local/go/src/runtime/proc.go:272"}
+{"level":"INFO","time":"2025-01-03T08:48:55.881Z","caller":"initialize/run.go:16","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2025-01-03T08:48:55.883Z","caller":"initialize/mysqlc.go:28","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2025-01-03T08:48:55.886Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2025-01-12T08:27:43.336Z","caller":"initialize/run.go:16","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2025-01-12T08:27:43.346Z","caller":"initialize/mysqlc.go:28","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2025-01-12T08:27:43.387Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2025-01-12T08:40:15.521Z","caller":"initialize/run.go:16","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2025-01-12T08:40:15.523Z","caller":"initialize/mysqlc.go:28","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2025-01-12T08:40:15.592Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2025-01-12T08:40:58.622Z","caller":"initialize/run.go:16","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2025-01-12T08:40:58.625Z","caller":"initialize/mysqlc.go:28","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2025-01-12T08:40:58.625Z","caller":"initialize/mysqlc.go:28","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2025-01-12T08:40:58.715Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2025-01-12T08:40:58.715Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2025-01-12T08:40:58.719Z","caller":"server/main.go:39","msg":"Logger info","start_server":"Error to start Server"}
+{"level":"INFO","time":"2025-01-12T08:41:57.528Z","caller":"initialize/run.go:16","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2025-01-12T08:41:57.529Z","caller":"initialize/mysqlc.go:28","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2025-01-12T08:41:57.527Z","caller":"initialize/run.go:16","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2025-01-12T08:41:57.612Z","caller":"initialize/mysqlc.go:28","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2025-01-12T08:41:57.619Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2025-01-12T08:41:57.619Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2025-01-12T08:41:57.621Z","caller":"server/main.go:39","msg":"Logger info","start_server":"Error to start Server"}
+{"level":"INFO","time":"2025-01-12T08:42:21.120Z","caller":"initialize/run.go:16","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2025-01-12T08:42:21.123Z","caller":"initialize/mysqlc.go:28","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2025-01-12T08:42:21.215Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2025-01-12T08:43:08.009Z","caller":"initialize/run.go:16","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2025-01-12T08:43:08.011Z","caller":"initialize/mysqlc.go:28","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2025-01-12T08:43:08.020Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2025-01-12T08:43:24.113Z","caller":"initialize/run.go:16","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2025-01-12T08:43:24.216Z","caller":"initialize/mysqlc.go:28","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2025-01-12T08:43:24.424Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2025-01-12T08:45:20.214Z","caller":"initialize/run.go:16","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2025-01-12T08:45:20.313Z","caller":"initialize/mysqlc.go:28","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2025-01-12T08:45:20.315Z","caller":"initialize/run.go:16","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2025-01-12T08:45:20.316Z","caller":"initialize/mysqlc.go:28","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2025-01-12T08:45:20.414Z","caller":"initialize/run.go:16","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2025-01-12T08:45:20.415Z","caller":"initialize/mysqlc.go:28","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2025-01-12T08:45:20.417Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2025-01-12T08:45:20.417Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2025-01-12T08:45:20.420Z","caller":"server/main.go:39","msg":"Logger info","start_server":"Error to start Server"}
+{"level":"INFO","time":"2025-01-12T08:45:20.513Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2025-01-12T08:45:20.515Z","caller":"server/main.go:39","msg":"Logger info","start_server":"Error to start Server"}
+{"level":"INFO","time":"2025-01-12T08:46:55.715Z","caller":"initialize/run.go:16","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2025-01-12T08:46:55.915Z","caller":"initialize/mysqlc.go:28","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2025-01-12T08:46:56.617Z","caller":"initialize/run.go:16","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2025-01-12T08:46:56.619Z","caller":"initialize/mysqlc.go:28","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2025-01-12T08:46:56.814Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2025-01-12T08:47:03.140Z","caller":"initialize/run.go:16","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2025-01-12T08:47:03.141Z","caller":"initialize/mysqlc.go:28","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2025-01-12T08:47:03.144Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2025-01-12T08:48:31.818Z","caller":"initialize/run.go:16","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2025-01-12T08:48:31.915Z","caller":"initialize/mysqlc.go:28","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2025-01-12T08:48:32.223Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2025-01-12T08:48:35.732Z","caller":"initialize/run.go:16","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2025-01-12T08:48:35.733Z","caller":"initialize/mysqlc.go:28","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2025-01-12T08:48:35.739Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2025-01-12T08:48:50.217Z","caller":"initialize/run.go:16","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2025-01-12T08:48:50.218Z","caller":"initialize/mysqlc.go:28","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2025-01-12T08:48:50.223Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2025-01-12T08:49:18.923Z","caller":"initialize/run.go:16","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2025-01-12T08:49:18.925Z","caller":"initialize/mysqlc.go:28","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2025-01-12T08:49:18.939Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2025-01-12T08:49:54.922Z","caller":"initialize/run.go:16","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2025-01-12T08:49:54.923Z","caller":"initialize/mysqlc.go:28","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2025-01-12T08:49:54.925Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2025-01-12T08:54:03.152Z","caller":"initialize/run.go:16","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2025-01-12T08:54:03.154Z","caller":"initialize/mysqlc.go:28","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2025-01-12T08:54:03.246Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2025-01-12T09:40:54.044Z","caller":"initialize/run.go:16","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2025-01-12T09:40:54.047Z","caller":"initialize/mysqlc.go:28","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2025-01-12T09:40:54.157Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"ERROR","time":"2025-01-12T09:41:16.653Z","caller":"auth/login_controller.go:82","msg":"Error registering user OTP","error":"Error 1062 (23000): Duplicate entry 'tuan02@gmail.com' for key 'crm_user_verifies.unique_verify_key'","stacktrace":"z-erp-internal-be/internal/controller/auth.(*cUserLogin).Register\n\t/app/internal/controller/auth/login_controller.go:82\ngithub.com/gin-gonic/gin.(*Context).Next\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/context.go:185\ngithub.com/gin-gonic/gin.CustomRecoveryWithWriter.func1\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/recovery.go:102\ngithub.com/gin-gonic/gin.(*Context).Next\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/context.go:185\ngithub.com/gin-gonic/gin.LoggerWithConfig.func1\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/logger.go:249\ngithub.com/gin-gonic/gin.(*Context).Next\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/context.go:185\ngithub.com/gin-gonic/gin.(*Engine).handleHTTPRequest\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/gin.go:633\ngithub.com/gin-gonic/gin.(*Engine).ServeHTTP\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/gin.go:589\nnet/http.serverHandler.ServeHTTP\n\t/usr/local/go/src/net/http/server.go:3210\nnet/http.(*conn).serve\n\t/usr/local/go/src/net/http/server.go:2092"}
+{"level":"INFO","time":"2025-01-12T10:01:43.946Z","caller":"initialize/run.go:16","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2025-01-12T10:01:43.949Z","caller":"initialize/mysqlc.go:28","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2025-01-12T10:01:44.040Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2025-01-12T14:18:48.392Z","caller":"initialize/run.go:16","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2025-01-12T14:18:48.486Z","caller":"initialize/mysqlc.go:28","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2025-01-12T14:18:48.789Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2025-01-12T14:19:33.492Z","caller":"initialize/run.go:16","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2025-01-12T14:19:33.496Z","caller":"initialize/mysqlc.go:28","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2025-01-12T14:19:33.503Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"ERROR","time":"2025-01-12T14:22:16.541Z","caller":"auth/login_controller.go:35","msg":"Error verifying OTP","error":"redis: nil","stacktrace":"z-erp-internal-be/internal/controller/auth.(*cUserLogin).VerifyOTP\n\t/app/internal/controller/auth/login_controller.go:35\ngithub.com/gin-gonic/gin.(*Context).Next\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/context.go:185\ngithub.com/gin-gonic/gin.CustomRecoveryWithWriter.func1\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/recovery.go:102\ngithub.com/gin-gonic/gin.(*Context).Next\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/context.go:185\ngithub.com/gin-gonic/gin.LoggerWithConfig.func1\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/logger.go:249\ngithub.com/gin-gonic/gin.(*Context).Next\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/context.go:185\ngithub.com/gin-gonic/gin.(*Engine).handleHTTPRequest\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/gin.go:633\ngithub.com/gin-gonic/gin.(*Engine).ServeHTTP\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/gin.go:589\nnet/http.serverHandler.ServeHTTP\n\t/usr/local/go/src/net/http/server.go:3210\nnet/http.(*conn).serve\n\t/usr/local/go/src/net/http/server.go:2092"}
+{"level":"ERROR","time":"2025-01-12T14:24:35.499Z","caller":"auth/login_controller.go:82","msg":"Error registering user OTP","error":"","stacktrace":"z-erp-internal-be/internal/controller/auth.(*cUserLogin).Register\n\t/app/internal/controller/auth/login_controller.go:82\ngithub.com/gin-gonic/gin.(*Context).Next\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/context.go:185\ngithub.com/gin-gonic/gin.CustomRecoveryWithWriter.func1\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/recovery.go:102\ngithub.com/gin-gonic/gin.(*Context).Next\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/context.go:185\ngithub.com/gin-gonic/gin.LoggerWithConfig.func1\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/logger.go:249\ngithub.com/gin-gonic/gin.(*Context).Next\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/context.go:185\ngithub.com/gin-gonic/gin.(*Engine).handleHTTPRequest\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/gin.go:633\ngithub.com/gin-gonic/gin.(*Engine).ServeHTTP\n\t/go/pkg/mod/github.com/gin-gonic/gin@v1.10.0/gin.go:589\nnet/http.serverHandler.ServeHTTP\n\t/usr/local/go/src/net/http/server.go:3210\nnet/http.(*conn).serve\n\t/usr/local/go/src/net/http/server.go:2092"}
+{"level":"INFO","time":"2025-01-12T15:12:20.983Z","caller":"initialize/run.go:16","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2025-01-12T15:12:20.982Z","caller":"initialize/run.go:16","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2025-01-12T15:12:20.984Z","caller":"initialize/mysqlc.go:28","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2025-01-12T15:12:20.984Z","caller":"initialize/mysqlc.go:28","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2025-01-12T15:12:21.045Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2025-01-12T15:12:21.047Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2025-01-12T15:12:21.047Z","caller":"server/main.go:39","msg":"Logger info","start_server":"Error to start Server"}
+{"level":"INFO","time":"2025-01-12T15:14:11.488Z","caller":"initialize/run.go:16","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2025-01-12T15:14:11.489Z","caller":"initialize/mysqlc.go:28","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2025-01-12T15:14:11.495Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2025-01-12T15:14:42.885Z","caller":"initialize/run.go:16","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2025-01-12T15:14:42.886Z","caller":"initialize/mysqlc.go:28","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2025-01-12T15:14:42.899Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2025-01-12T15:15:06.112Z","caller":"initialize/run.go:16","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2025-01-12T15:15:06.113Z","caller":"initialize/mysqlc.go:28","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2025-01-12T15:15:06.118Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2025-01-12T15:15:31.228Z","caller":"initialize/run.go:16","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2025-01-12T15:15:31.229Z","caller":"initialize/mysqlc.go:28","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2025-01-12T15:15:31.279Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2025-01-12T15:15:59.291Z","caller":"initialize/run.go:16","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2025-01-12T15:15:59.293Z","caller":"initialize/mysqlc.go:28","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2025-01-12T15:15:59.303Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2025-01-12T15:16:36.683Z","caller":"initialize/run.go:16","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2025-01-12T15:16:36.684Z","caller":"initialize/mysqlc.go:28","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2025-01-12T15:16:36.689Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2025-01-12T15:17:15.794Z","caller":"initialize/run.go:16","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2025-01-12T15:17:15.795Z","caller":"initialize/mysqlc.go:28","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2025-01-12T15:17:15.801Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2025-01-12T15:18:05.000Z","caller":"initialize/run.go:16","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2025-01-12T15:18:05.001Z","caller":"initialize/mysqlc.go:28","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2025-01-12T15:18:05.008Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2025-01-12T15:18:36.685Z","caller":"initialize/run.go:16","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2025-01-12T15:18:36.687Z","caller":"initialize/mysqlc.go:28","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2025-01-12T15:18:36.693Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2025-01-18T08:10:37.295Z","caller":"initialize/run.go:16","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2025-01-18T08:10:37.297Z","caller":"initialize/mysqlc.go:28","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2025-01-18T08:10:37.300Z","caller":"initialize/redis.go:49","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2025-09-07T15:44:34.182Z","caller":"initialize/run.go:17","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2025-09-07T15:44:34.183Z","caller":"initialize/mysqlc.go:29","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2025-09-07T15:44:34.234Z","caller":"initialize/redis.go:50","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2025-09-08T13:47:15.109Z","caller":"initialize/run.go:17","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2025-09-08T13:47:15.110Z","caller":"initialize/mysqlc.go:29","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2025-09-08T13:47:15.114Z","caller":"initialize/redis.go:50","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2025-09-08T14:10:55.973Z","caller":"initialize/run.go:17","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2025-09-08T14:10:55.975Z","caller":"initialize/mysqlc.go:29","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2025-09-08T14:10:56.011Z","caller":"initialize/redis.go:50","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2025-09-08T14:11:32.162Z","caller":"initialize/run.go:17","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2025-09-08T14:11:32.163Z","caller":"initialize/mysqlc.go:29","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2025-09-08T14:11:32.169Z","caller":"initialize/redis.go:50","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2025-09-08T14:11:41.568Z","caller":"initialize/run.go:17","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2025-09-08T14:11:41.569Z","caller":"initialize/mysqlc.go:29","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2025-09-08T14:11:41.577Z","caller":"initialize/redis.go:50","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2025-09-08T14:11:45.963Z","caller":"initialize/run.go:17","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2025-09-08T14:11:45.964Z","caller":"initialize/mysqlc.go:29","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2025-09-08T14:11:45.966Z","caller":"initialize/redis.go:50","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2025-09-08T14:12:56.257Z","caller":"initialize/run.go:17","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2025-09-08T14:12:56.258Z","caller":"initialize/mysqlc.go:29","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2025-09-08T14:12:56.267Z","caller":"initialize/redis.go:50","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2025-09-08T14:13:07.584Z","caller":"initialize/run.go:17","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2025-09-08T14:13:07.584Z","caller":"initialize/mysqlc.go:29","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2025-09-08T14:13:07.589Z","caller":"initialize/redis.go:50","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2025-09-08T14:13:25.860Z","caller":"initialize/run.go:17","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2025-09-08T14:13:25.860Z","caller":"initialize/mysqlc.go:29","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2025-09-08T14:13:25.864Z","caller":"initialize/redis.go:50","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2025-09-08T14:13:30.768Z","caller":"initialize/run.go:17","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2025-09-08T14:13:30.769Z","caller":"initialize/mysqlc.go:29","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2025-09-08T14:13:30.770Z","caller":"initialize/redis.go:50","msg":"Value example redis2: ","score":"200"}
+{"level":"INFO","time":"2025-09-08T14:13:46.560Z","caller":"initialize/run.go:17","msg":"Logger info","ok":"oke"}
+{"level":"INFO","time":"2025-09-08T14:13:46.560Z","caller":"initialize/mysqlc.go:29","msg":"Initializing  MySql Successfully"}
+{"level":"INFO","time":"2025-09-08T14:13:46.563Z","caller":"initialize/redis.go:50","msg":"Value example redis2: ","score":"200"}
